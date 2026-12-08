@@ -1,6 +1,6 @@
 ---
 title: 特伦托大学
-order: 3
+order: 14
 description: 特伦托大学 ICT 与认知科学项目的学科例外说明。
 ---
 
